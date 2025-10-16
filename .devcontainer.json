@@ -1,0 +1,8 @@
+{
+  "image": "wso2/wso2mi:4.4.0",
+  "customizations": {
+    "vscode": {
+      "extensions": ["wso2.micro-integrator"]
+    }
+  }
+}
